@@ -8,5 +8,5 @@
 Python • Pandas • SQL • scikit-learn • Docker • Vue  
 
 ### Connect With Me
-[LinkedIn](#) • [Email](#)
+[LinkedIn](https://www.linkedin.com/in/andres-martinez-reviriego/) • [Email](andresmarevi@gmail.com)
 
