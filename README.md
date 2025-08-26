@@ -1,4 +1,4 @@
-# Hi, I'm Andrés 👋 — Data Scientist & Aspiring ML Engineer
+# Hi, I'm Andrés 👋 — Data Scientist & ML Engineer
 
 ### Featured Projects
 - 🐾 **Pawtel** – A full-stack web app to search and book pet accommodations, with Django + MySQL on the backend and Vue 3 on the frontend.  
